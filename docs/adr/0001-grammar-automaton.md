@@ -1,6 +1,6 @@
 # ADR 0001: the plate grammar is one explicit automaton
 
-Status: accepted (architect, 2026-10-18); expanded during M0 by the executing agent.
+Status: accepted (2026-10-18).
 
 ## Context
 
@@ -49,8 +49,8 @@ Option 3, in `plate_reader/grammar.py`:
 ## Behaviour changes, recorded
 
 - Temporary plates now accept 1 to 6 digits, as `ARCHITECTURE.md` §5 specifies; the old
-  regex accepted only 5 or 6. Open question for the architect: confirm the digit range
-  with the firm's experts.
+  regex accepted only 5 or 6. The firm's experts have not
+  confirmed that range.
 - A whitespace-only gap inside the digits of a standard plate is now repaired
   (`248 30-أ-1`); before, only temporary plates were repaired this way. A dash inside the
   digits is still rejected.

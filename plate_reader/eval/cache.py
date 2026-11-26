@@ -1,6 +1,6 @@
 """A content-addressed cache of recogniser reads.
 
-The EasyOCR baseline costs about a second per crop, and later milestones re-evaluate the
+The EasyOCR baseline costs about a second per crop, and later runs re-evaluate the
 same deterministic synthetic sets with more recognisers. A read is cached under the hash of
 the recogniser's name, version and the exact image bytes, so any change to the image, the
 model or the code version that the recogniser reports misses the cache. Only recognisers

@@ -24,7 +24,7 @@ app = typer.Typer(
 Kind = Literal["group", "command"]
 
 #: (module, command name, kind). A module that does not exist yet is skipped, so a
-#: milestone's commands land together with the module that implements them.
+#: command lands together with the module that implements it.
 COMMANDS: Final[tuple[tuple[str, str, Kind], ...]] = (
     ("read", "read", "command"),
     ("data", "data", "group"),

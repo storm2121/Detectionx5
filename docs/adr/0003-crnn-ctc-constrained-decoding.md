@@ -1,6 +1,6 @@
 # ADR 0003: a CRNN with CTC and grammar-constrained beam search beside the EasyOCR path
 
-Status: accepted (architect, 2026-10-18); expanded during M0 and M2 by the executing agent.
+Status: accepted (2026-10-18).
 
 ## Context
 
@@ -27,7 +27,7 @@ calibration and conformal sets.
   compares PyTorch and ONNX Runtime outputs on fixtures.
 - The EasyOCR path stays as the baseline and the harness reports both.
 
-## As built (M2)
+## As built
 
 - Network: channels `(32, 64, 128, 160)` over four residual stages, a two-layer BiLSTM with
   hidden size `128`, input `32 x 160`, `40` time steps; about one and a half million

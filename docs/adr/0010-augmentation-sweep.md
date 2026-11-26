@@ -1,7 +1,6 @@
 # ADR 0010: the augmentation sweep fine-tunes and scores a separate pseudo-real split
 
-Status: accepted (architect, M8, 2026-10-19), with the adoption rule below; proposed by the
-executing agent in M6.
+Status: accepted (2026-10-19), with the adoption rule below.
 
 ## Context
 
@@ -36,9 +35,9 @@ The sweep is cheap enough to run on one GPU in about half an hour and answers a 
 question than a from-scratch search: which degradations help the shipped model transfer
 further. Once real photos exist, the objective should move to their validation split.
 
-## Outcome (M8)
+## Outcome
 
-The architect asked for the best configuration to be trained in full and kept only if it
+The best configuration was to be trained in full and kept only if it
 is better. `plate train crnn --augment-from results/sweep.json` trained it from scratch with
 the shipped recipe and calibrated it the same way; `plate compare-crnn` then read the
 synthetic test split and the pseudo-real set with both models through the served decoder,
@@ -48,4 +47,4 @@ synthetic test split has an interval entirely above zero; the pseudo-real set is
 not used to decide. The interval on the synthetic test split included zero, so the shipped
 weights stayed and nothing that depends on them changed. The pseudo-real difference is in
 `results/crnn_comparison.json` and the model card; whether the rule should weigh it is a
-question for the architect, not something the comparison settles.
+separate decision, not something the comparison settles.

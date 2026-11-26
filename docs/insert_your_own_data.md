@@ -1,6 +1,6 @@
 # Insert your own data
 
-Status: v3 (the real-data benchmark pass; v2 was M7, v1 M0). Every command below exists and
+Status: v3 (the real-data benchmark pass). Every command below exists and
 runs on synthetic stand-ins; a private set of held-out street photos now runs through the
 evaluation part of it (section 4).
 

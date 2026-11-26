@@ -1,16 +1,15 @@
 # ADR 0012: the console's design system: tokens, headless controls, Motion and Lucide
 
-Status: accepted (executing agent, 2026-10-19, under the architect's design brief
-`docs/DESIGN.md`). Deviates from ARCHITECTURE §12 and ADR 0006, which name "PrimeVue
-components with a custom theme and design tokens".
+Status: accepted (2026-10-19). Deviates from ARCHITECTURE §12 and ADR 0006, which name
+"PrimeVue components with a custom theme and design tokens".
 
 ## Context
 
-The design brief sets the console's foundations: the platform's system type stack, one
+The design pass sets the console's foundations: the platform's system type stack, one
 accent, a nine-step neutral ramp, a 4 px space scale, translucent chrome, controls that
 respond on pointer-down, springs for everything a user can touch, interruptible
-transitions, and reduced-motion, reduced-transparency and higher-contrast variants. It
-allows PrimeVue to stay only if it is fully themed through the console's tokens.
+transitions, and reduced-motion, reduced-transparency and higher-contrast variants. PrimeVue
+could stay only if it were fully themed through the console's tokens.
 
 The console used five PrimeVue components (Button, InputText, SelectButton, Select,
 ToggleSwitch) on an Aura preset. Aura brings its own design tokens, CSS transitions on

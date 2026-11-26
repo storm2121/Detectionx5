@@ -1,6 +1,6 @@
 # ADR 0013: the real benchmark resamples vehicles, reads photos end to end, and says what it is not
 
-Status: accepted (executing agent, real-data benchmark pass, 2026-10-20). Deviates from
+Status: accepted (2026-10-20). Deviates from
 ARCHITECTURE §9 ("bootstrap CIs by image") and §3 (`data/eval/labels.csv` has seven columns).
 
 ## Context

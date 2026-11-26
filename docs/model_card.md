@@ -1,6 +1,6 @@
 # Model card: CRNN plate recogniser
 
-Status: v2 (milestones M6 and M7; v1 was M2). Every number on this page is rendered by
+Status: v2. Every number on this page is rendered by
 `uv run plate docs render` from `results/train_crnn.json`, `results/calibration_crnn.json`,
 `results/sweep.json` and `results/eval_*.json`; `uv run plate docs check` fails if one is
 edited by hand. Synthetic results are not real-world accuracy.

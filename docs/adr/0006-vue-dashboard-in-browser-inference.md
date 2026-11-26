@@ -1,7 +1,6 @@
 # ADR 0006: Vue 3 with TypeScript, D3 and ONNX Runtime Web
 
-Status: accepted (architect, 2026-10-18); expanded during M0 by the executing agent (the
-dashboard itself is M5 and M6).
+Status: accepted (2026-10-18).
 
 ## Context
 
@@ -17,7 +16,7 @@ equations, onnxruntime-web for an in-browser mode (WebGPU when available, WASM f
 pnpm, Storybook for Vue, Vitest, Playwright, axe. Parity with the Python pipeline is
 enforced in CI on fixtures written by the Python side to `results/parity_fixtures.json`.
 
-Constraints fixed now so M2 to M4 produce what M5 and M6 need:
+Constraints fixed up front so the models and the service produce what the console needs:
 
 - The CRNN ONNX graph outputs raw logits; temperature, softmax and the constrained beam
   run outside the graph (ADR 0003), so the TypeScript port has one well-defined
@@ -31,7 +30,7 @@ Constraints fixed now so M2 to M4 produce what M5 and M6 need:
 Two inference implementations to keep aligned (hence the parity tests); heavier front-end
 tooling; a demo that works without a server and never uploads a photo.
 
-## Implementation notes (M5, executing agent)
+## Implementation notes: the console
 
 - Versions are pinned exactly (`apps/dashboard/package.json`, `pnpm-lock.yaml`) to the
   majors the console was written and verified against: Vue 3.5, Vue Router 4, Pinia 3,
@@ -57,7 +56,7 @@ tooling; a demo that works without a server and never uploads a photo.
   page in both themes at desktop and phone width and fails on any violation, and checks that
   no page scrolls sideways.
 
-## Implementation notes (M6, executing agent)
+## Implementation notes: in-browser inference
 
 - The in-browser runtime (`apps/dashboard/src/inference`) ports every step the Python
   pipeline takes between a decoded photo and a read: Ultralytics' letterbox, OpenCV's

@@ -1,5 +1,5 @@
 /**
- * Motion presets (docs/DESIGN.md §3). Everything a person can touch moves on a critically
+ * Motion presets. Everything a person can touch moves on a critically
  * damped spring that starts from the element's current on-screen value, so a transition can
  * be interrupted and redirected; bounce appears only after a drag release. When the reader
  * asks for reduced motion, springs and slides become a short opacity cross-fade.

@@ -13,7 +13,7 @@ across views, conformal prediction sets with a coverage guarantee, a review queu
 active-learning loop, background jobs for batches and video, observability, a Vue dashboard, and
 in-browser inference with parity tests against the Python pipeline.
 
-Real data is a **placeholder until the final step**: a documented folder layout plus a validator.
+Real data stays out of the repository: `data/` is a documented folder layout plus a validator.
 The repository never names where the original training images came from.
 
 ## 2. Principles
@@ -39,7 +39,7 @@ The repository never names where the original training images came from.
 
 ```mermaid
 flowchart LR
-  subgraph Data["data/ (placeholder until the final step)"]
+  subgraph Data["data/ (layout and validator; files stay local)"]
     DET[(detector: YOLO images + labels)]
     OCR[(ocr: crops + labels.csv)]
     EVAL[(eval: photos + labels.csv)]
@@ -90,7 +90,7 @@ Compose services: `api`, `worker`, `redis`, `postgres`, `dashboard`, `otel-colle
 │   └── telemetry.py                 # OpenTelemetry spans, Prometheus metrics
 ├── services/api/                    # FastAPI app, SQLAlchemy models, Alembic, RQ jobs, SSE progress
 ├── apps/dashboard/                  # Vue 3 + TypeScript + Vite + Pinia + PrimeVue + D3 + onnxruntime-web
-├── data/                            # PLACEHOLDER: README.md + layout + validator; real files gitignored
+├── data/                            # README.md + layout + validator; real files gitignored
 │   ├── detector/{images,labels}/{train,val}   data/detector.yaml
 │   ├── ocr/{train,val}/labels.csv             # crop_path,plate_text,format
 │   └── eval/labels.csv                        # image_path,plate_text,format,x1,y1,x2,y2 (bbox optional)

@@ -1,6 +1,6 @@
 # ADR 0008: the Python environment (uv, Python 3.12, CUDA 12.6 PyTorch, headless OpenCV)
 
-Status: accepted (executing agent, 2026-10-18).
+Status: accepted (2026-10-18).
 
 ## Context
 

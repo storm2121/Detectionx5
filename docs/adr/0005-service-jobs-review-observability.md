@@ -1,6 +1,6 @@
 # ADR 0005: FastAPI with Redis-backed jobs, a PostgreSQL review queue and OpenTelemetry
 
-Status: accepted (architect, 2026-10-18); expanded during M0 and M4 by the executing agent.
+Status: accepted (2026-10-18).
 
 ## Context
 
@@ -25,7 +25,7 @@ metrics.
 - Host ports: API 8100, PostgreSQL 5433, Redis 6380, Prometheus 9100, Grafana 3100,
   OpenTelemetry collector 4319 (gRPC) and 4320 (HTTP), dashboard 5174.
 
-## As built (M4)
+## As built
 
 - `services/api/main.py`: `create_app(settings, engine_factory, queue_factory)`; the engine
   (`engine.py`) is detection (ONNX detector when `models/detector.onnx` exists, else photos
@@ -56,7 +56,7 @@ metrics.
   the collector (no trace store such as Tempo is in the Compose service list).
 - Containers: `Dockerfile.api` and `Dockerfile.worker` install only the runtime
   dependencies (no PyTorch, ADR 0007) with the CRNN and detector ONNX files;
-  `Dockerfile.dashboard` serves a placeholder page until M5.
+  `Dockerfile.dashboard` served a placeholder page until the console was built.
 - The detector is exported with Ultralytics' `nms=False`, which keeps YOLOv10's NMS-free
   one-to-one head (`(1, 300, 6)` boxes), the same head the PyTorch path selects; the
   default export emits the one-to-many head, which would need NMS and would not match. The
@@ -64,7 +64,7 @@ metrics.
   stride-aligned rectangle as Ultralytics' PyTorch predictor; padding to a square instead
   changed confidences noticeably (`tests/test_tracking_registry.py` checks the parity).
 
-## Architect review (2026-10-18)
+## Review (2026-10-18)
 
 - `PLATE_ALPHA` defaults to 0.05; empty conformal sets are queued for review unless
   `PLATE_REVIEW_SKIP_EMPTY_SETS` is set (the former `PLATE_REVIEW_EMPTY_SETS` is gone).

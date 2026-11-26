@@ -1,7 +1,7 @@
 # ADR 0011: real photos lead the user flow; synthetic data is a development tool
 
-Status: accepted (architect's task brief, 2026-10-19). Deviates from ARCHITECTURE §14,
-which describes `just demo` as "synthetic data, eval, compose up", and from the M5 Read page,
+Status: accepted (2026-10-19). Deviates from ARCHITECTURE §14,
+which describes `just demo` as "synthetic data, eval, compose up", and from the first Read page,
 which offered three synthetic photos to try.
 
 ## Context

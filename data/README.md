@@ -1,7 +1,7 @@
-# data/ (placeholder)
+# data/
 
-This folder is a **placeholder until real data exists**. The repository ships only this
-README, the folder layout (empty folders kept with `.gitkeep`) and `detector.yaml`. Real
+Real photos and labels live here, on the machine that holds them. The repository ships only
+this README, the folder layout (empty folders kept with `.gitkeep`) and `detector.yaml`. Real
 photos, crops, labels and videos are ignored by git, and a pre-commit check refuses any
 image, video, archive or CSV with more than 50 rows staged under `data/`.
 

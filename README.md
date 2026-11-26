@@ -57,8 +57,8 @@ $ just demo        # the whole stack in Compose; prints where the console is
 - **No real data is no excuse for no measurement.** A seeded generator renders plates with
   open-licensed fonts and documented degradations; every split has its own seed; every
   metric has a bootstrap interval; a heavier pseudo-real preset stands in for the
-  sim-to-real gap; and `data/` is a documented placeholder with a validator, ready for real
-  photos.
+  sim-to-real gap; and `data/` is a documented layout with a validator, so real photos plug
+  in without code changes.
 - **Two runtimes, one answer.** The browser runtime is a TypeScript port of the Python
   pipeline's image operations, decoders and fusion; CI fails when it disagrees with the
   Python pipeline on the committed fixtures.
@@ -412,8 +412,7 @@ the detector beside its synthetic scenes, then the synthetic harness: metrics wi
 intervals, reliability diagrams, letter confusions, fusion by number of views, coverage),
 Models (the sim-to-real gap first, then the active models, thresholds, the registry, the
 training curve and the augmentation sweep), Methods (the equations) and Browser parity. Light and dark themes, phone width, axe-checked; screenshots of every page in both
-themes are in [`docs/images`](docs/images), and the design's departures from its brief in
-[`docs/DESIGN_NOTES.md`](docs/DESIGN_NOTES.md).
+themes are in [`docs/images`](docs/images).
 
 **The service:**
 
@@ -556,7 +555,7 @@ services/api/           the service: reads, review, jobs, metrics, migrations
 apps/dashboard/         the console and the in-browser runtime
 models/                 the detector and the CRNN (ONNX and PyTorch) with metadata
 results/                every committed metric, as JSON
-data/                   the real-data placeholder
+data/                   the real-data layout (files stay local)
 docs/                   ADRs, model and data cards, methods, guides
 tests/                  the Python test suite and the fixtures shared with the console
 ```

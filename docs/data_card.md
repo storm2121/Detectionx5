@@ -1,6 +1,6 @@
 # Data card
 
-Status: v3 (the real-data benchmark pass; v2 was M6 and M7, v1 the follow-up to M4).
+Status: v3 (the real-data benchmark pass).
 Synthetic results are not real-world accuracy. Every count on this page is rendered from
 `results/*.json` by `uv run plate docs render`.
 
@@ -32,7 +32,7 @@ Synthetic results are not real-world accuracy. Every count on this page is rende
   available plate dataset released under CC BY 4.0, plus photographs from the firm's
   experts; that data is not in this repository.
 - **Real training data**: none. Nothing real is in the repository; `data/` is a documented
-  placeholder (`data/README.md`, `docs/insert_your_own_data.md`) checked by
+  layout (`data/README.md`, `docs/insert_your_own_data.md`) checked by
   `plate data validate`, and the private photos live only in a working copy.
 
 ## The real benchmark
@@ -69,7 +69,7 @@ How it was built:
   (disagreement, invalid, unreadable, or dirty, cut off, blurred or glared) went to a third
   pass at a higher zoom with a contrast-equalised copy and a wider view. What the third pass
   could not settle is left out of `labels.csv` and listed, with the box, the three readings
-  and the reason, in a private `unresolved.csv` for Mohamed to settle. Both passes were made
+  and the reason, in a private `unresolved.csv`. Both passes were made
   by the same transcriber (the AI agent that built the set), so they are not independent annotators; the
   grammar check and the third pass are what catch a slip.
 - **Groups.** The eighth column of `labels.csv`, `group`, joins a vehicle with every photo it
@@ -103,7 +103,7 @@ seeded from `(seed, kind, index, view)`, so no two splits share a sample.
 - **Formats**: standard plates are digits (one to five), one of the six letters
   `أ ب د ه و ط`, and a region code (one or two digits); temporary plates are digits followed
   by `WW`. The temporary format accepts **one to six digits**, as the architecture
-  specifies, until Mohamed confirms the range with the firm (the original reader accepted
+  specifies, until the range is confirmed with the firm (the original reader accepted
   five or six). The grammar automaton (`plate_reader/grammar.py`) is the single place to
   change it.
 - **Appearance**: the bundled fonts approximate plate lettering; backgrounds are procedural,

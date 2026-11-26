@@ -3,7 +3,7 @@
 A recogniser maps one plate crop (BGR) to a :class:`ViewRead`. The EasyOCR baseline wraps
 the original segmentation-and-vote path unchanged, so the harness measures exactly what the
 CLI, GUI and legacy API run. The CRNN recognisers (greedy, constrained beam) register here
-in milestone M2.
+too.
 """
 
 from __future__ import annotations

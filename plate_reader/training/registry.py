@@ -3,7 +3,7 @@
 Promoting a version records what is known about it at that moment: which file it is, the
 metrics every committed results file reports for it (each with its set kind), the
 fingerprint of the data it was trained on, and when. The service serves the registry at
-``GET /models``; the dashboard's Models page (M5) reads it from there.
+``GET /models``; the dashboard's Models page reads it from there.
 """
 
 from __future__ import annotations

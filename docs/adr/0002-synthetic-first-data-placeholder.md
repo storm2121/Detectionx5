@@ -1,6 +1,6 @@
 # ADR 0002: synthetic first, real data as a placeholder
 
-Status: accepted (architect, 2026-10-18); expanded during M0 and M1 by the executing agent.
+Status: accepted (2026-10-18).
 
 ## Context
 
@@ -29,7 +29,7 @@ drop into a documented place.
   `tools/repo_guards.py` stores only SHA-256 digests of the normalised tokens and checks
   every tracked file (pre-commit, CI) and every commit message (commit-msg hook).
 
-## Generator design (M1)
+## Generator design
 
 - `plate_reader/synthetic/`: plates rendered from grammar tokens with bundled OFL fonts
   (Barlow Condensed for digits and `W`, Noto Kufi Arabic and Noto Naskh Arabic at several

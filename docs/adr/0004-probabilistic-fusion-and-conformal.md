@@ -1,6 +1,6 @@
 # ADR 0004: probabilistic multi-view fusion and conformal prediction sets
 
-Status: accepted (architect, 2026-10-18); expanded during M0, M2 and M3 by the executing agent.
+Status: accepted (2026-10-18).
 
 ## Context
 
@@ -31,7 +31,7 @@ to send it for review.
   over both the calibration and the test split, so it includes the variability of the
   threshold itself.
 
-## As built (M2 and M3)
+## As built
 
 - `fusion.probabilistic_fusion` implements the product of renormalised per-view posteriors
   with a floor for unproposed candidates and per-view weights as exponents (logarithmic
@@ -51,14 +51,14 @@ to send it for review.
   candidate is less conforming than the calibration quantile. The review policy queues sets
   with more than one string (as specified); queueing empty sets is a service setting
   (`PLATE_REVIEW_EMPTY_SETS`), off by default, and a smaller alpha is the better lever for a
-  model this accurate. Open question for the architect.
+  model this accurate.
 - Defaults follow calibration (ADR 0009): `pipeline.PlatePipeline` (the calibrated CRNN
   path the service builds on) fuses probabilistically by default with the vote selectable;
   the original EasyOCR `read_images` uses `fusion="auto"`, which falls back to the vote
   because EasyOCR's vote shares are not calibrated and the vote measures better for them on
   the multi-view synthetic sets.
 
-## Architect review (2026-10-18)
+## Review (2026-10-18)
 
 - The service serves sets at alpha 0.05 (`PLATE_ALPHA`) and the review trigger uses the same
   level; the harness keeps reporting alpha 0.1 and 0.05.

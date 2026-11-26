@@ -122,7 +122,7 @@ demo-synthetic:
     docker compose up --build -d --wait
     uv run python tools/demo_read.py
 
-# The gate every milestone must pass.
+# The gate every change must pass.
 check: lint type guards dashboard-check
     uv run pytest -q --cov=plate_reader --cov-report=term --cov-fail-under=85
     uv run plate docs check

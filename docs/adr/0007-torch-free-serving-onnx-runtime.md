@@ -1,6 +1,6 @@
 # ADR 0007: torch-free serving through ONNX Runtime
 
-Status: accepted (executing agent, 2026-10-18). Refines ARCHITECTURE.md §10 and §11,
+Status: accepted (2026-10-18). Refines ARCHITECTURE.md §10 and §11,
 which do not fix the serving runtime.
 
 ## Context

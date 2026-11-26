@@ -1,5 +1,5 @@
 /**
- * Reordering a grid by direct manipulation (docs/DESIGN.md §3). The dragged item tracks the
+ * Reordering a grid by direct manipulation. The dragged item tracks the
  * pointer 1:1 from where it was grabbed, rubber-bands past the edges of its zone, and on
  * release a spring carrying the pointer's velocity settles it into its slot; the items it
  * passes slide aside on critically damped springs that start from wherever they are. Touch

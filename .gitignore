@@ -30,8 +30,8 @@ runs/
 crops/
 *.log
 
-# Real data is a placeholder until the final step: only the README,
-# detector.yaml and the empty layout are tracked.
+# Real data never enters git: only the README, detector.yaml and the empty layout are
+# tracked.
 data/**
 !data/**/
 !data/README.md

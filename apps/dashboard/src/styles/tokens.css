@@ -1,5 +1,5 @@
 /*
- * Design tokens of the DetectionX5 console (docs/DESIGN.md §2). Every colour, size, space,
+ * Design tokens of the DetectionX5 console. Every colour, size, space,
  * radius, material and motion value a component uses is one of these custom properties;
  * components never carry a raw colour. Light is the default. Dark is selected, not
  * inverted: `data-theme="dark"` (the theme store sets it on <html>, and Storybook on a
