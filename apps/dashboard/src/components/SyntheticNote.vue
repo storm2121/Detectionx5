@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import NoticeBlock from './ui/NoticeBlock.vue'
 
-/** The label every synthetic figure carries (AGENT_RULES §1.3), with what it applies to. */
+/** The label every synthetic figure carries, with what it applies to. */
 withDefaults(defineProps<{ detail?: string }>(), { detail: '' })
 </script>
 

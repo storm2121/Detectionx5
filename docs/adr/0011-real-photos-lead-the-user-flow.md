@@ -40,5 +40,3 @@ invites reading synthetic scores as accuracy.
 The first number a visitor reads is a real one, with its interval and n; the synthetic
 numbers stay available and labelled for the people who develop the models. The real set is
 small, so every real figure carries a wide interval, and the docs say so next to it.
-AGENT_RULES §6 still describes the definition of done of the rebuild with the old `just
-demo`; that description now applies to `just demo-synthetic`.

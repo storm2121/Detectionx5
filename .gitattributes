@@ -8,7 +8,7 @@
 # Shell scripts must keep LF even on Windows checkouts (they run inside containers).
 *.sh text eol=lf
 
-# Never munge binary assets. Models stay under 15 MB each (AGENT_RULES §4.4).
+# Never munge binary assets. Models stay under 15 MB each.
 *.pt binary
 *.pth binary
 *.onnx binary

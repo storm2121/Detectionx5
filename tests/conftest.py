@@ -1,6 +1,6 @@
 """Shared test configuration.
 
-Hypothesis runs derandomised by default so CI is deterministic (AGENT_RULES §3.4); set
+Hypothesis runs derandomised by default so CI is deterministic; set
 ``HYPOTHESIS_PROFILE=explore`` locally to search with fresh random examples.
 """
 

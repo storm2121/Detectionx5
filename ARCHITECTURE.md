@@ -1,8 +1,6 @@
 # DetectionX5 platform: architecture
 
-Status: architecture v1, written 2026-10-18 by the architect session (Fable). The executing agent
-builds against this document and `MILESTONES.md`, under `AGENT_RULES.md`. Deviations go through an
-ADR in `docs/adr/`.
+Status: architecture v1, 2026-10-18. Deviations are recorded as ADRs in `docs/adr/`.
 
 ## 1. What this is
 
@@ -78,7 +76,7 @@ Compose services: `api`, `worker`, `redis`, `postgres`, `dashboard`, `otel-colle
 
 ```
 .
-├── ARCHITECTURE.md  AGENT_RULES.md  MILESTONES.md  PROGRESS.md  CHANGELOG.md
+├── ARCHITECTURE.md  CHANGELOG.md
 ├── pyproject.toml  uv.lock  .python-version (3.12)  justfile  .pre-commit-config.yaml
 ├── plate_reader/                    # core library (existing package, extended)
 │   ├── grammar.py                   # the plate automaton: formats, alphabet, validation, enumeration

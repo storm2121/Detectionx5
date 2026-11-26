@@ -1,4 +1,4 @@
-"""Repository guards (AGENT_RULES §1.1 and §1.2), run in CI as ordinary tests."""
+"""Repository guards (``tools/repo_guards.py``), run in CI as ordinary tests."""
 
 from __future__ import annotations
 

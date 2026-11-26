@@ -1,4 +1,4 @@
-# DetectionX5 task runner. Every Python command runs through uv (AGENT_RULES §3.1).
+# DetectionX5 task runner. Every Python command runs through uv.
 # Recipes use only commands that behave the same in sh and PowerShell.
 
 set windows-shell := ["powershell.exe", "-NoLogo", "-NoProfile", "-Command"]

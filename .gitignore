@@ -30,7 +30,7 @@ runs/
 crops/
 *.log
 
-# Real data is a placeholder until the final step (AGENT_RULES §1.1): only the README,
+# Real data is a placeholder until the final step: only the README,
 # detector.yaml and the empty layout are tracked.
 data/**
 !data/**/

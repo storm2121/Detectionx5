@@ -1,7 +1,7 @@
 """Procedural backgrounds: car bodywork around a crop, and whole scenes for the detector.
 
-Backgrounds are generated, never photographed, so no real vehicle enters the repository
-(AGENT_RULES §1.4). They only need the statistics that matter to a plate reader: a paint
+Backgrounds are generated, never photographed, so no real vehicle enters the repository.
+They only need the statistics that matter to a plate reader: a paint
 colour around the plate, gradients, low-frequency texture and occasional edges.
 """
 

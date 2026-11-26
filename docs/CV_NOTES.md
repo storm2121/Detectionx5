@@ -34,7 +34,7 @@ and synthetic results are not real-world accuracy.
   a review queue whose corrections export as training data, background video jobs with
   tracking, and OpenTelemetry traces and Prometheus metrics in Grafana and Tempo." Code:
   `services/api/`, `docker-compose.yml`, `docker/`. Tests: `tests/test_service.py`,
-  `tests/test_tracking_registry.py`. Verified end to end: `PROGRESS.md`, M4 and M5.
+  `tests/test_tracking_registry.py`.
 - **The console.** "Designed a Vue 3 and TypeScript console for the reader with D3
   calibration and confusion views, a review queue and a character-level confidence
   heatmap." Code: `apps/dashboard/`. Tests: the Vitest suite in `apps/dashboard/src`,

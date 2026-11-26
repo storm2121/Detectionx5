@@ -100,7 +100,7 @@ change itself (PrimeVue out; headless controls, Motion and Lucide in) is ADR 001
 - **Plate strings inside running text** (the correction field's example and placeholder) are
   wrapped in left-to-right override marks, for the same reason the plate class overrides
   bidi: plain bidi would show `24830-ب-1` as `24830-1-ب`.
-- **The synthetic label stays on every page** (AGENT_RULES §1.3) as a quiet note in the flow,
+- **The synthetic label stays on every page** as a quiet note in the flow,
   not an alarm, and in the footer.
 
 ## Deliverables

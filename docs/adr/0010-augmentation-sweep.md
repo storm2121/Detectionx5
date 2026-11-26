@@ -5,7 +5,7 @@ executing agent in M6.
 
 ## Context
 
-MILESTONES M6 asks for `plate sweep`: an Optuna search over augmentation strengths against
+The original plan asks for `plate sweep`: an Optuna search over augmentation strengths against
 the pseudo-real set, with reduced short trainings. Two facts shape it. A CRNN trained from
 scratch reads almost nothing for its first epochs of synthetic crops, so a from-scratch
 trial short enough for a sweep scores zero whatever its augmentation, and the first attempt
