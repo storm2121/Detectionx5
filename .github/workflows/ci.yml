@@ -94,7 +94,9 @@ jobs:
 
   dashboard:
     name: dashboard (lint, types, build, unit tests, Storybook, browser parity)
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest is Ubuntu 26.04, for which the locked Playwright (1.53) has no
+    # browser build, and the parity check is tied to the browser it was verified with.
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: apps/dashboard
@@ -120,7 +122,8 @@ jobs:
 
   dashboard-e2e:
     name: dashboard smoke and accessibility against Compose
-    runs-on: ubuntu-latest
+    # Pinned for the same reason as the dashboard job: Playwright 1.53 has no Ubuntu 26.04 build.
+    runs-on: ubuntu-24.04
     needs: [dashboard]
     env:
       COREPACK_ENABLE_DOWNLOAD_PROMPT: "0"
