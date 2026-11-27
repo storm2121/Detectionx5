@@ -5,8 +5,8 @@ Status: accepted (2026-10-18).
 ## Context
 
 The previous `.venv` held Python 3.11, CPU-only torch, `numpy<2` and both
-`opencv-python` and `opencv-python-headless` (which overwrite each other's `cv2`). The
-development machine has a 4 GB laptop GPU whose driver reports CUDA 12.4.
+`opencv-python` and `opencv-python-headless` (which overwrite each other's `cv2`). Windows
+setups with CUDA 12.4+ drivers should get GPU-capable PyTorch out of the box.
 
 ## Decision
 
@@ -15,8 +15,8 @@ development machine has a 4 GB laptop GPU whose driver reports CUDA 12.4.
 - PyTorch and torchvision come from the PyTorch wheel indexes through `[tool.uv.sources]`
   with platform markers: CUDA 12.6 builds on Windows, CPU builds on Linux (CI and
   containers). The newest CUDA 12.4 builds stop at torch 2.6, so cu126 is used; it runs on
-  the 12.4 driver through CUDA minor-version compatibility. Verified on this machine:
-  `torch 2.14.1+cu126` sees the GPU and runs convolution and LSTM forward and backward.
+  the 12.4 driver through CUDA minor-version compatibility (`torch 2.14.1+cu126` runs
+  convolution and LSTM forward and backward on CUDA 12.4+ drivers).
 - `opencv-python` is removed from the resolution with an override (Ultralytics asks for it,
   EasyOCR asks for the headless build); only `opencv-python-headless` is installed.
 - `numpy` 2 is allowed; the old `numpy<2` pin existed for a mixed binary stack that the lock

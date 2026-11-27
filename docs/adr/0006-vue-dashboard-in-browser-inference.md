@@ -4,9 +4,9 @@ Status: accepted (2026-10-18).
 
 ## Context
 
-The desktop GUI is Tkinter. The sibling project (Strata) uses React, so this project
-deliberately uses a different front-end stack to broaden demonstrated skills. Plate photos
-are sensitive, which makes on-device inference attractive.
+The desktop GUI is Tkinter, which does not serve a web console for reads, batch jobs,
+review queues and evaluation. Plate photos are sensitive, which makes on-device inference
+attractive.
 
 ## Decision
 

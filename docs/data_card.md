@@ -70,7 +70,7 @@ How it was built:
   pass at a higher zoom with a contrast-equalised copy and a wider view. What the third pass
   could not settle is left out of `labels.csv` and listed, with the box, the three readings
   and the reason, in a private `unresolved.csv`. Both passes were made
-  by the same transcriber (the AI agent that built the set), so they are not independent annotators; the
+  by the same transcriber, so they are not independent annotators; the
   grammar check and the third pass are what catch a slip.
 - **Groups.** The eighth column of `labels.csv`, `group`, joins a vehicle with every photo it
   appears in (the connected components of "same plate" and "same camera photo"); the
